@@ -40,6 +40,8 @@ For each wallet, call `list_transactions(address, chain, since, limit: 100)`:
 
 Call `screen_address(sender, chain)` once per distinct sender, not once per transfer. For every sender at **HIGH or CRITICAL**, also call `explain_risk_path`.
 
+Before you flag a sender, check what it is: an exchange hot wallet (category `cex`) means the real payer is that exchange's customer, and a MEDIUM score from indirect exposure is normal there. Watch for a sender created minutes before the payment whose gas came from an instant exchange or a mixer: that is worth a note even at a LOW score.
+
 ## 4. Report
 
 Start with one line: "N incoming payments, M senders, K flagged".

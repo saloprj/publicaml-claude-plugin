@@ -1,9 +1,12 @@
 {
   "name": "publicaml",
   "displayName": "PublicAML",
-  "description": "Free crypto AML screening in Claude Code: risk-score any Bitcoin, Ethereum, BNB Chain, TRON or Solana address, screen every incoming payment to your wallets, verify that a counterparty paid an invoice, and trace stolen funds.",
-  "version": "0.1.0",
-  "author": { "name": "PublicAML", "email": "info@publicaml.org" },
+  "description": "Free crypto AML screening and investigations in Claude Code: risk-score any Bitcoin, Ethereum, BNB Chain, TRON or Solana address, screen incoming payments, verify invoice payments, trace stolen funds through swaps and bridges, and investigate hacks end to end.",
+  "version": "0.2.0",
+  "author": {
+    "name": "PublicAML",
+    "email": "info@publicaml.org"
+  },
   "homepage": "https://publicaml.org/mcp/",
   "documentationUrl": "https://publicaml.org/mcp/",
   "supportUrl": "mailto:info@publicaml.org",
@@ -12,5 +15,18 @@
   "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/saloprj/publicaml-claude-plugin",
   "license": "MIT",
-  "keywords": ["aml", "kyt", "crypto", "compliance", "sanctions", "risk-score", "bitcoin", "ethereum", "tron", "bsc", "usdt", "mcp"]
+  "keywords": [
+    "aml",
+    "kyt",
+    "crypto",
+    "compliance",
+    "sanctions",
+    "risk-score",
+    "bitcoin",
+    "ethereum",
+    "tron",
+    "bsc",
+    "usdt",
+    "mcp"
+  ]
 }

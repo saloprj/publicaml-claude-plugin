@@ -7,7 +7,8 @@ Announcement: https://publicaml.org/claude-code/ · Step-by-step guide: https://
 - **check-address**: risk score 0-100, level, sanctions exposure and the risk path for any Bitcoin, Ethereum, BNB Chain, TRON or Solana address or transaction.
 - **incoming-payments**: screen every incoming payment to your wallets (KYT). Flags HIGH and CRITICAL senders and suggests an action for each.
 - **verify-invoice-payment**: confirm a counterparty really paid an invoice. It checks the asset, amount and network on-chain, then AML-screens the payer before you accept.
-- **trace-funds**: follow stolen funds to exchanges, mixers and bridges, or walk a wallet's source of funds.
+- **trace-funds**: follow stolen funds through swaps, bridges (THORChain, Across, LI.FI, Relay…), deposit services and mixers to the endpoints that can still freeze them, or walk a wallet's source of funds.
+- **investigate-incident**: a full hack or scam investigation: verify the loss on-chain, find the attacker wallets, trace every leg, list what is still held and who can freeze it, and draft the freeze requests.
 
 ## Install
 
@@ -16,12 +17,17 @@ Announcement: https://publicaml.org/claude-code/ · Step-by-step guide: https://
 /plugin install publicaml@publicaml
 ```
 
+Restart Claude Code. Check with `/plugin`: PublicAML should be enabled, and `/mcp` should list `publicaml` as connected.
+
+To update later: `/plugin marketplace update publicaml`, then restart.
+
 Then ask in plain language, for example:
 
 - "Check TXyz… for AML risk"
 - "Screen all incoming payments to our wallets this week"
 - "Did ACME pay invoice 1042: 4,800 USDT TRC-20 to TXyz…?"
 - "Where did the funds from 0xabc… go?"
+- "Investigate the X protocol exploit from this tweet: …"
 
 Or call a skill directly: `/publicaml:incoming-payments`.
 

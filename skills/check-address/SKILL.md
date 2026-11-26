@@ -30,6 +30,15 @@ Infer it from the format, ask only when it is truly ambiguous:
    - **Why:** direct vs indirect exposure and the top sources from step 2.
    - **Link:** the `publicaml_url` from the result, for the full report.
 
+## Reading the result
+
+- `aml_score: null` means **not assessed**, never 0 and never clean.
+- **Incidents and roles.** An address can appear in an incident as the attacker, a laundering hop, or a **victim**. "victim, not accused" is the opposite of an accusation; say so plainly.
+- `community_claims` and incidents marked "community report, not confirmed" are one person's report. Quote them as a report, never as who the address is.
+- **Exchange hot wallets and deposit addresses.** The score describes the exchange's flow, not its customer. A deposit address belongs to one customer of that exchange.
+- **A fresh wallet that forwards everything to a service within minutes** is usually that service's deposit address, not a "parked" or hidden wallet.
+- `report_url` is the victim-report form. Offer it only if the person lost funds.
+
 ## Rules
 
 - A score is a risk signal, not a legal verdict. Never write "this person is a criminal". Write "the address received funds from …".
